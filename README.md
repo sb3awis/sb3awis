@@ -12,7 +12,7 @@
   <img src="https://files.catbox.moe/8u64gf.jpg" alt="Ayaz Coding" width="320" style="border-radius: 24px; box-shadow: 0 8px 20px rgba(0,0,0,0.35);" />
 </div>
 <div align="center">
-  <a href="https://github.com/ayazaliofc">
+  <a href="https://github.com/sb3awis">
     <img src="https://komarev.com/ghpvc/?username=sb3awis&label=Profile%20Visits&color=000000&style=for-the-badge" alt="Profile Views" />
   </a>
 </div>
